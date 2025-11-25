@@ -1,0 +1,44 @@
+Performing C++ SOURCE FILE Test CMAKE_HAVE_LIBC_PTHREAD failed with the following output:
+Change Dir: /home/leeap1ng/Projects/Particle-Effects/3rdparty/build/x86_64/httplib/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/make -f Makefile cmTC_cd88f/fast && make[2]: Entering directory '/home/leeap1ng/Projects/Particle-Effects/3rdparty/build/x86_64/httplib/CMakeFiles/CMakeTmp'
+/usr/bin/make  -f CMakeFiles/cmTC_cd88f.dir/build.make CMakeFiles/cmTC_cd88f.dir/build
+make[3]: Entering directory '/home/leeap1ng/Projects/Particle-Effects/3rdparty/build/x86_64/httplib/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_cd88f.dir/src.cxx.o
+/usr/lib/ccache/g++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu++11 -o CMakeFiles/cmTC_cd88f.dir/src.cxx.o -c /home/leeap1ng/Projects/Particle-Effects/3rdparty/build/x86_64/httplib/CMakeFiles/CMakeTmp/src.cxx
+Linking CXX executable cmTC_cd88f
+/usr/local/lib/python3.8/dist-packages/cmake/data/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cd88f.dir/link.txt --verbose=1
+/usr/lib/ccache/g++ CMakeFiles/cmTC_cd88f.dir/src.cxx.o -o cmTC_cd88f 
+/usr/bin/ld: CMakeFiles/cmTC_cd88f.dir/src.cxx.o: in function `main':
+src.cxx:(.text+0x46): undefined reference to `pthread_create'
+/usr/bin/ld: src.cxx:(.text+0x52): undefined reference to `pthread_detach'
+/usr/bin/ld: src.cxx:(.text+0x5e): undefined reference to `pthread_cancel'
+/usr/bin/ld: src.cxx:(.text+0x6f): undefined reference to `pthread_join'
+collect2: error: ld returned 1 exit status
+make[3]: *** [CMakeFiles/cmTC_cd88f.dir/build.make:99: cmTC_cd88f] Error 1
+make[3]: Leaving directory '/home/leeap1ng/Projects/Particle-Effects/3rdparty/build/x86_64/httplib/CMakeFiles/CMakeTmp'
+make[2]: *** [Makefile:127: cmTC_cd88f/fast] Error 2
+make[2]: Leaving directory '/home/leeap1ng/Projects/Particle-Effects/3rdparty/build/x86_64/httplib/CMakeFiles/CMakeTmp'
+
+
+Source file was:
+#include <pthread.h>
+
+static void* test_func(void* data)
+{
+  return data;
+}
+
+int main(void)
+{
+  pthread_t thread;
+  pthread_create(&thread, NULL, test_func, NULL);
+  pthread_detach(thread);
+  pthread_cancel(thread);
+  pthread_join(thread, NULL);
+  pthread_atfork(NULL, NULL, NULL);
+  pthread_exit(NULL);
+
+  return 0;
+}
+

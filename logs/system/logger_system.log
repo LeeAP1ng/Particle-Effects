@@ -1,0 +1,6 @@
+[2025-11-19 20:23:44.523] [SYSTEM] [error] Failed to create logger for prefix: user, error: logger with name 'user' already exists
+[2025-11-19 20:23:44.628] [SYSTEM] [error] Failed to create logger for prefix: exception, error: logger with name 'exception' already exists
+[2025-11-19 20:23:44.628] [SYSTEM] [error] Failed to create logger for prefix: system, error: logger with name 'system' already exists
+[2025-11-19 20:26:14.118] [SYSTEM] [error] Failed to create logger for prefix: user, error: logger with name 'user' already exists
+[2025-11-19 20:26:14.234] [SYSTEM] [error] Failed to create logger for prefix: exception, error: logger with name 'exception' already exists
+[2025-11-19 20:26:14.234] [SYSTEM] [error] Failed to create logger for prefix: system, error: logger with name 'system' already exists

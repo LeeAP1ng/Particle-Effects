@@ -1,0 +1,9 @@
+libdir=/home/leeap1ng/Projects/Particle-Effects/3rdparty/install/x86_64/lib
+includedir=/home/leeap1ng/Projects/Particle-Effects/3rdparty/install/x86_64/include
+
+Name: gtest
+Description: GoogleTest (without main() function)
+Version: 1.14.0
+URL: https://github.com/google/googletest
+Libs: -L${libdir} -lgtest -lpthread
+Cflags: -I${includedir} -DGTEST_HAS_PTHREAD=1

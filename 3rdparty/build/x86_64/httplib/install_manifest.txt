@@ -1,0 +1,5 @@
+/home/leeap1ng/Projects/Particle-Effects/3rdparty/install/x86_64/include/httplib.h
+/home/leeap1ng/Projects/Particle-Effects/3rdparty/install/x86_64/lib/cmake/httplib/httplibConfig.cmake
+/home/leeap1ng/Projects/Particle-Effects/3rdparty/install/x86_64/lib/cmake/httplib/httplibConfigVersion.cmake
+/home/leeap1ng/Projects/Particle-Effects/3rdparty/install/x86_64/lib/cmake/httplib/FindBrotli.cmake
+/home/leeap1ng/Projects/Particle-Effects/3rdparty/install/x86_64/lib/cmake/httplib/httplibTargets.cmake
